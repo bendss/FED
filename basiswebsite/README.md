@@ -40,11 +40,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   #### Screenshot(s) van de eerste pagina (small screen): 
   Home
-  <img src="./readme-images/smallscreen.home.1.png" width="375px" alt="een scherm foto van de home pagina van lab111">
+  <img src="readme-images/smallscreen.home.1.png" width="375px" alt="een scherm foto van de home pagina van lab111">
 
   #### Screenshot(s) van de tweede pagina (small screen):
   Film Informatie
-  <img src="/readme-images/smallscreen.bar.1.png" width="375px" alt="een scherm foto van de bar pagina van lab111">
+  <img src="readme-images/smallscreen.bar.1.png" width="375px" alt="een scherm foto van de bar pagina van lab111">
  
 </details>
 
@@ -52,17 +52,17 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
 ## Toegankelijkheidstest 1/2 (week 1)
 
-<details>
+<details open>
   <summary>uitwerken na test in 2<sup>e</sup> werkgroep</summary>
 
   ### Bevindingen
   Lijst met je bevindingen die in de test naar voren kwamen:
 
-  <img src="/readme-images/wcag1.jpg" width="375px" alt="een scherm foto van de bar pagina van lab111">
-  <img src="/readme-images/wcag2.jpg" width="375px" alt="een scherm foto van de bar pagina van lab111">
-  <img src="/readme-images/wcag3.jpg" width="375px" alt="een scherm foto van de bar pagina van lab111">
-  <img src="/readme-images/wcag4.jpg" width="375px" alt="een scherm foto van de bar pagina van lab111">
-  <img src="/readme-images/wcag5.jpg" width="375px" alt="een scherm foto van de bar pagina van lab111">
+  <img src="/readme-images/wcag1.jpg" width="375px" alt="wcag checklist foto 1">
+  <img src="/readme-images/wcag2.jpeg" width="375px" alt="wcag checklist foto 2">
+  <img src="/readme-images/wcag3.jpeg" width="375px" alt="wcag checklist foto 3">
+  <img src="/readme-images/wcag4.jpeg" width="375px" alt="wcag checklist foto 4">
+  <img src="/readme-images/wcag5.jpeg" width="375px" alt="wcag checklist foto 5">
 
   
 
