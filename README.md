@@ -40,11 +40,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   #### Screenshot(s) van de eerste pagina (small screen): 
   Home
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/smallscreen.home.1.png" width="375px" alt="een scherm foto van de home pagina van lab111">
 
   #### Screenshot(s) van de tweede pagina (small screen):
   Film Informatie
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/smallscreen.bar.1.png" width="375px" alt="een scherm foto van de bar pagina van lab111">
  
 </details>
 
@@ -52,11 +52,20 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
 ## Toegankelijkheidstest 1/2 (week 1)
 
-<details>
+<details open>
   <summary>uitwerken na test in 2<sup>e</sup> werkgroep</summary>
 
   ### Bevindingen
   Lijst met je bevindingen die in de test naar voren kwamen:
+
+  <img src="/readme-images/wcag1.jpg" width="375px" alt="wcag checklist foto 1">
+  <img src="/readme-images/wcag2.jpeg" width="375px" alt="wcag checklist foto 2">
+  <img src="/readme-images/wcag3.jpeg" width="375px" alt="wcag checklist foto 3">
+  <img src="/readme-images/wcag4.jpeg" width="375px" alt="wcag checklist foto 4">
+  <img src="/readme-images/wcag5.jpeg" width="375px" alt="wcag checklist foto 5">
+
+  
+
 
 </details>
 
@@ -68,13 +77,17 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
   ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
+  <img src="/readme-images/homebreakdown1.png" width="375px" alt="breakdown van de hele pagina">
+  <img src="/readme-images/homebreakdown2.png" width="375px" alt="breakdown van de hele pagina">
+  <img src="/readme-images/homebreakdown3.png" width="375px" alt="breakdown van de hele pagina">
+  <img src="/readme-images/barbreakdown1.png" width="375px" alt="breakdown van de hele pagina">
+  <img src="/readme-images/barbreakdown2.png" width="375px" alt="breakdown van de hele pagina">
+  <img src="/readme-images/barbreakdown3.png" width="375px" alt="breakdown van de hele pagina">
 
   ### dynamisch deel (bijv menu): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
 
   ### wellicht nog een dynamisch deel (bijv filter): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
+
 
 </details>
 
@@ -94,7 +107,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   ### Agenda voor meeting
   samen met je groepje opstellen
 
-  | student 1      | student 2          | student 3    | student 4        |
+  | Bener          | Samya              | Zineb        |       Phon       |
   | ---            | ---                | ---          | ---              |
   | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
   | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
@@ -104,10 +117,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   ### Verslag van meeting
   hier na afloop snel de uitkomsten van de meeting vastleggen
 
-  - punt 1
-  - punt 2
-  - nog een punt
-  - ...
+Mijn vragen:
+
+1.⁠ ⁠Wanneer gebruik ik Ul en wanneer Ol?
+2.⁠ ⁠⁠Ik heb lang niet gecodeerd. Hoe onderscheid ik een parent en een child? En wat betekenden ze?
+3.⁠ ⁠⁠Op mijn website (lab111.nl) staat er op de homepage geen H1. Echter begint deze pagina met een grote logo. Mag deze als H1 worden gebruikt?
 
 </details>
 
