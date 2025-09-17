@@ -43,7 +43,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <img src="readme-images/smallscreen.home.1.png" width="375px" alt="een scherm foto van de home pagina van lab111">
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  Film Informatie
+  Bar
   <img src="readme-images/smallscreen.bar.1.png" width="375px" alt="een scherm foto van de bar pagina van lab111">
  
 </details>
