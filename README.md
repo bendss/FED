@@ -107,11 +107,21 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   ### Agenda voor meeting
   samen met je groepje opstellen
 
-  | Bener          | Samya              | Zineb        |       Phon       |
-  | ---            | ---                | ---          | ---              |
-  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
-  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
-  | ...            | ...                | ...          | ...              |
+  Samya
+  1.Kan ik in een section andere html elementen stoppen zonder een article om de section heen te zetten?
+  2.Moet je een section zetten om de header als er een img in zit en een link?
+
+  Zineb
+  1.⁠Hoe kun je iconen downloaden van de site?
+  2.Er bestaat geen h1 op de homepage van Cowboy, ik heb er nu voor gekozen om een visually hidden h1 te kiezen voor de screenreader, maar eigenlijk zou er wel een zichtbare h1 moeten zijn. Dit kan niet Cruiser zijn of Go Dutch, want dan zou Cruiser ST of de andere slogan ook een h1 moeten zijn maar er is maar een h1 op een pagina.
+  3.Wanneer gebruik ik section en wanneer article?
+  Bijvoorbeeld bij de herhaalde productblokken (Cruiser, Cruiser ST).
+  4.Wanneer gebruik ik figure en figcaption, en wanneer alleen een img?
+
+  Phon
+  1.In iedergeval of je ook (meerdere) section in je footer mag hebben?
+  2.Wat is de html element die ik moet gebruiken voor de beoordeling onderaan (img?) 
+  3.Moet er in de head een header of is dat onnodig (moet er een header zijn).
 
 
   ### Verslag van meeting
