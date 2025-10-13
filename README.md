@@ -141,7 +141,7 @@ Mijn vragen:
 
 ## Voortgang 2 (week 3)
 
-<details>
+<detail>
   <summary>uitwerken voor 2<sup>e</sup> voortgang</summary>
 
   ### Stand van zaken

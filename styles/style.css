@@ -29,3 +29,44 @@
 
 /* jouw code */
 
+/* body{
+	background-color: #FFC8DD;
+}
+
+header{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1em;
+}
+
+header img{
+  width: 62px;
+  height: 62px;
+  margin-left: 1em;
+}
+
+main img{
+	width: 100%;
+	height: auto;
+	display: block;
+} */
+
+body {
+  background-color: #FFC8DD;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* header{
+	background-color: red;
+
+}
+
+@media(min-width:){
+	header{
+		back
+	}
+
+}
+ */
