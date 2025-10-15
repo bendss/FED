@@ -123,15 +123,18 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   2.Wat is de html element die ik moet gebruiken voor de beoordeling onderaan (img?) 
   3.Moet er in de head een header of is dat onnodig (moet er een header zijn).
 
-
-  ### Verslag van meeting
-  hier na afloop snel de uitkomsten van de meeting vastleggen
-
-Mijn vragen:
+  Mijn vragen:
 
 1.⁠ ⁠Wanneer gebruik ik Ul en wanneer Ol?
 2.⁠ ⁠⁠Ik heb lang niet gecodeerd. Hoe onderscheid ik een parent en een child? En wat betekenden ze?
 3.⁠ ⁠⁠Op mijn website (lab111.nl) staat er op de homepage geen H1. Echter begint deze pagina met een grote logo. Mag deze als H1 worden gebruikt?
+
+
+
+  ### Verslag van meeting
+  hier na afloop snel de uitkomsten van de meeting vastleggen
+
+  Uitkomsten: Maak vooruitgang, waar je tegen aanloopt vraag het gelijk.
 
 </details>
 
@@ -149,22 +152,31 @@ Mijn vragen:
 
 
   ### Agenda voor meeting
-  samen met je groepje opstellen
+Samya
+Vraag 1: kan ik dezelfde h3’s gebruiken in 1 lijstje gebruiken
+Vraag 2: kan ik li’s gebruiken voor de content op mijn website ipv sections? Welke zou beter zijn?
+Vraag 3: met welke html tag verberg ik de h1 op mijn website
+Vraag 4: hoe kan ik de border radius aanpassen op 1 hoek van een css element?
+Vraag 5: hoe maak ik drop downs in een hamburger menu?
 
-  | student 1      | student 2          | student 3    | student 4        |
-  | ---            | ---                | ---          | ---              |
-  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
-  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
-  | ...            | ...                | ...          | ...              |
+Zineb
+--
+
+Phon
+1.Waar kan ik gratis svg downloaden?
+2.Mag ik andere inhoud in mijn code verwerken dan wat ik in mijn readme staat?
+3.Kan ik ergens een "correct" tag volgorde van HTML en CSS vinden
+
+Mijn vragen
+1: Hoe overlap ik 2 foto’s op elkaar?
+2: Maak je een hamburger menu als icon?
+3: Hoe plaats ik dingen op volgorde in HTML? (bijvoorbeeld de volgorde van de nav en hoe je dat moet nesten).
+4: Hebben we al gehad, maar hoe maak ik code responsive?
 
 
   ### Verslag van meeting
-  hier na afloop snel de uitkomsten van de meeting vastleggen
-
-  - punt 1
-  - punt 2
-  - nog een punt
-- ...
+  Uitkomsten: Begin gewoon met je html zonder te denken aan je css. Plak alles op je html en werk daarna aan je css.
+  Bij de volgende voortgang kan je daar vragen over stellen.
 
 </details>
 
@@ -196,15 +208,24 @@ Mijn vragen:
 
 
   ### Agenda voor meeting
-  samen met je groepje opstellen
+Samya
+1.Hoe zet ik iconen in de footer naast elkaar?
+2.⁠ ⁠⁠Mijn sluit knop van de hamburger menu doet het niet, waar kan dat aan liggen?
+3.⁠ ⁠⁠hoe style ik foto’s in een bepaalde vorm?
 
-  | student 1      | student 2          | student 3    | student 4        |
-  | ---            | ---                | ---          | ---              |
-  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
-  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
-  | ...            | ...                | ...          | ...              |
+  Zineb
+  /
 
+  Phon
+ /
 
+ Mijn vragen
+1.⁠ ⁠Hoe maak je ook alweer een foto carousel/slider? (Automatisch)
+2.⁠ ⁠Hoe maak ik hover animaties in die carousel?
+3.⁠ ⁠Hoe maak ik die blauwe lijntjes tussendoor mijn sections in mijn website?  (lab111.nl)
+4.⁠ ⁠Specials img of banner?
+5.⁠ ⁠Hoe verstop ik de rest van tekst in mijn captions?
+6.⁠ ⁠Icoontjes in footer. Hover, linkjes, svg?
   ### Verslag van meeting
   hier na afloop snel de uitkomsten van de meeting vastleggen
 
