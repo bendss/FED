@@ -214,7 +214,10 @@ Samya
 3.⁠ ⁠⁠hoe style ik foto’s in een bepaalde vorm?
 
   Zineb
-  /
+  1.Waarom zie ik niet alle html elementen van mijn footer?
+  2.Klopt mijn css hyrargie: common, index en testrit
+  3.Hoe kan ik de kleur van mijn iconen aanpassen 
+  4.Ik heb in mijn navigatie a gebruikt ipv buttons. Kan ik dit in javascript makkelijk gebruiken, omdat het dus niet echt wordt gelinkt naar een pagina maar op de pagina blijft.
 
   Phon
  /
