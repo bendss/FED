@@ -211,8 +211,39 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Nb. ChatGpT en andere AI horen er ook bij.
   Nb. Vermeld de bronnen ook in je code.
 
-  1. bron 1
-  2. bron 2
-  3. ...
+### AI
+1. Claude – hulp bij het verbeteren van de HTML-structuur, CSS-layout (grid, flexbox, media queries), het hamburgermenu met JavaScript, het SVG-kruisje, het omzetten van afbeeldingen naar WebP en uitleg van de code.
+
+### Lesmateriaal FED
+2. FED-slides "De opdracht" en "Beoordelingsformulier" – criteria, do's en don'ts.
+3. FED-slides "Oefening goede CSS" – CSS remedy (Jen Simmons), opbouw van het CSS-bestand, selectors.
+4. FED-slides "Oefening JS 3-stap 2 – Hamburger menu" – 2-buttons burger, class toonMenu, Escape-toets.
+5. FED-slides "WCAG checklist" en "Toegankelijkheid testen 2/2".
+6. CodePen JS 3-stap oefening 1 – https://codepen.io/shooft/pen/pvjpGMy (querySelector, addEventListener, classList).
+7. CodePen Flexbox oefening 4 – https://codepen.io/shooft/pen/vENdvzK (carousel met scroll-snap, tekst over afbeelding met grid-area).
+8. CodePen Grid oefening 2 – https://codepen.io/shooft/pen/RNWxbRy (object-fit, klik-feedback met :active en translateY).
+9. CodePen Grid oefening 4 – https://codepen.io/shooft/pen/xbwpKdr (repeat(auto-fit, minmax()) voor de kaartjes).
+10. CodePen Animaties oefening 2 – https://codepen.io/shooft/pen/NPGzYVZ (sticky header).
+
+### Tools
+11. Chrome Carousel Configurator – https://chrome.dev/carousel-configurator/ (carousel met ::scroll-button).
+12. Google Fonts, Open Sans – https://fonts.google.com/specimen/Open+Sans
+
+### HTML en toegankelijkheid
+13. MDN – aria-label: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-label
+14. W3C – Disclosure (Show/Hide) Pattern (menuknop): https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/
+15. MDN – het time-element: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/time
+16. MDN – het address-element: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/address
+17. MDN – het strong-element: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/strong
+18. MDN – het article-element: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article
+19. The A11Y Project – checklist: https://www.a11yproject.com/checklist/
+
+### CSS
+20. MDN – prefers-color-scheme (donker thema): https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme
+21. MDN – ::placeholder: https://developer.mozilla.org/en-US/docs/Web/CSS/::placeholder
+
+### Content en afbeeldingen
+22. LAB111 – https://www.lab111.nl/ (teksten, foto's, posters, logo).
+23. Telefoon- en Instagram-icoon: zelf gemaakt in Illustrator (als je ze gebruikt).
 
 </details>
