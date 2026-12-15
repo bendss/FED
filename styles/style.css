@@ -27,46 +27,184 @@
 /* JOUW STYLING */
 /****************/
 
-/* jouw code */
 
-/* body{
-	background-color: #FFC8DD;
-}
-
-header{
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	padding: 1em;
-}
-
-header img{
-  width: 62px;
-  height: 62px;
-  margin-left: 1em;
-}
-
-main img{
-	width: 100%;
-	height: auto;
-	display: block;
-} */
-
-body {
-  background-color: #FFC8DD;
-  margin: 0;
-  font-family: sans-serif;
-}
-
-/* header{
-	background-color: red;
-
-}
-
-@media(min-width:){
+/* @media(min-width:){
 	header{
 		back
 	}
 
+} */
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #f7cce0;
 }
- */
+
+/* NAVIGATIE */
+
+/* ====== Header & Navigatie ====== */
+header {
+  background-color: #f7cce0; /* roze achtergrond */
+  padding: 10px 40px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ====== Logo ====== */
+nav img {
+  height: 60px;
+  width: auto;
+}
+
+/* ====== Navigatielinks ====== */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #00008b; /* donkerblauw */
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #3b009a; /* paars tint bij hover */
+}
+
+/* ====== Hamburger en zoekicoon ====== */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 22px;
+  color: #00008b;
+  cursor: pointer;
+}
+
+.nav-icons i:hover {
+  color: #3b009a;
+}
+
+/* ====== Responsieve stijl (hamburger menu) ====== */
+@media (max-width: 500px) {
+  nav ul {
+    display: none;
+  }
+
+  .nav-icons {
+    display: flex;
+  }
+}
+
+
+/* HERO IMAGE */
+
+main section:first-child h1{
+	display: flex;
+	justify-content: center;
+}
+
+main section:first-child{
+	background-image: url(/images/210710-Pizzaweekend-36-scaled-e1706874742827-2048x1252.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+
+/* CAROUSEL */
+
+
+
+main section:nth-of-type(2) ul{
+
+  margin:0;
+	padding:0;
+	list-style-type:"";
+	
+	display: flex;
+	gap:1em;
+
+	overflow-x:auto;
+
+	scroll-snap-type:x mandatory;
+
+	overscroll-behavior-x:contain;
+
+	scroll-behavior:smooth;
+	anchor-name: --carousel;
+}
+
+main section:nth-of-type(2) ul{
+  &::scroll-button(*) {
+    position: fixed;
+    position-anchor: --carousel;
+    position-visibility: always;
+    font-family: "Material Symbols Outlined";
+		
+		display:block;
+		width:1em;
+		height:3em;
+		border-radius:50%;
+		border:none;
+    
+  }
+
+  &::scroll-button(right) {
+    position-area: inline-end center;
+    content: '→' / 'Next';
+		
+		background-color:red;
+		margin-left:1em;
+  }
+
+  &::scroll-button(left) {
+    position-area: inline-start center;
+    content: '←' / 'Previous';
+		margin-right:1em;
+		
+		background-color:green;
+  }
+	
+	&::scroll-button(*):disabled {
+		border-radius:0;
+	}
+}
+
+
+
+main section:nth-of-type(2) ul li{
+	margin-left: 30px;
+  
+}
+
+main section:nth-of-type(2) ul li img{
+  max-height: 10vw;
+  
+
+}
+
+/* TABEL */
+
+table th{
+margin-left: 0;
+}
+
+main section:nth-of-type(3) table{
+width: 100%;
+margin: 0;
+top: 5em;
+padding: 3em;
+}
+
+ 
